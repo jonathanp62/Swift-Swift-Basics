@@ -22,6 +22,7 @@ enum Application {
         Functions.run()
         Closures.run()
         Classes.run()
+        Enumerations.run()
     }
     
     /// The hello function
