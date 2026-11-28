@@ -12,6 +12,10 @@ enum Enumerations {
     static func run() {
         ranks()
         suits()
+        
+        let kingOfHearts = Card(rank: .king, suit: .hearts)
+        
+        print(kingOfHearts.simpleDescription())
     }
     
     /// The ranks method
