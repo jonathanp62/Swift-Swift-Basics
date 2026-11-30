@@ -49,7 +49,7 @@ enum ControlFlow {
         
         print(optionalString == nil)    // false
 
-        var optionalName: String? = "John Appleseed"
+        var optionalName: String? = "Jane Doe"
         var greeting = "Hello!"
         
         if let name = optionalName {

@@ -23,6 +23,25 @@ enum Application {
         Closures.run()
         Classes.run()
         Enumerations.run()
+        
+        let dispatchGroup = DispatchGroup()
+        let servers = ["primary", "secondary"]
+
+        dispatchGroup.enter()
+        
+        Task.detached {
+            await withTaskGroup(of: Void.self) { taskGroup in
+                for server in servers {
+                    taskGroup.addTask {
+                        await Concurrency.connectUser(to: server)
+                    }
+                }
+            }
+            
+            dispatchGroup.leave()
+        }
+        
+        dispatchGroup.wait()
     }
     
     /// The hello function
