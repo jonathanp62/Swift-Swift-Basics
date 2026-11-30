@@ -12,7 +12,7 @@ enum Concurrency {
     /// An asynchronous function
     /// - Parameter server: The type of server
     /// - Returns: A numeric user ID
-    private static func fetchUserID(from server: String) async -> Int {
+    static func fetchUserID(from server: String) async -> Int {
         if server == "primary" {
             return 97
         }
@@ -42,5 +42,22 @@ enum Concurrency {
         let greeting = await "Hello \(username), user ID \(userID)"
         
         print(greeting)
+    }
+}
+
+// Actors are similar to classes, except they ensure that different asynchronous
+// functions can safely interact with an instance of the same actor at the same time.
+
+/// The server connection actor
+actor ServerConnection {
+    var server: String = "primary"
+    private var activeUsers: [Int] = []
+    
+    func connect() async -> Int {
+        let userID = await Concurrency.fetchUserID(from: server)
+        
+        activeUsers.append(userID)
+        
+        return userID
     }
 }

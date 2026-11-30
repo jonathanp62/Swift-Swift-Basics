@@ -38,6 +38,11 @@ enum Application {
                 }
             }
             
+            let serverConnection = ServerConnection()
+            let userID = await serverConnection.connect()
+            
+            print("User ID: \(userID)")
+            
             dispatchGroup.leave()
         }
         
