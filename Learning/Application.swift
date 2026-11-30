@@ -47,7 +47,7 @@ enum Application {
     /// The hello function
     /// - Parameter person: The name of the person
     /// - Returns: A personalized greeting string
-    static func hello(person: String) -> String {
+    private static func hello(person: String) -> String {
         return "Hello, \(person)!"
     }
 }

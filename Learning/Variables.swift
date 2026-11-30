@@ -36,12 +36,12 @@ enum Variables {
     
     /// Print the value as a width
     /// - Parameter value: The width as a string
-    static func printWidth(value: String) {
+    private static func printWidth(value: String) {
         print(value)
     }
 
     /// The apples and oranges function
-    static func applesAndOranges() {
+    private static func applesAndOranges() {
         let apples = 3
         let oranges = 5
         let appleSummary = "I have \(apples) apples."

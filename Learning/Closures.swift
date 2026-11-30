@@ -34,7 +34,7 @@ enum Closures {
     }
     
     /// A basic closure with no parameters
-    static func basic() {
+    private static func basic() {
         let sayHello = {
             print("Hello from a closure")
         }
@@ -43,7 +43,7 @@ enum Closures {
     }
     
     /// A closure with parameters and a return value
-    static func parametersAndReturn() {
+    private static func parametersAndReturn() {
         let add = { (a: Int, b: Int) -> Int in
             return a + b
         }
@@ -53,7 +53,7 @@ enum Closures {
     
     
     /// Passing a closeure to a function
-    static func passingToFunction() {
+    private static func passingToFunction() {
         func performAction(completion: () -> Void) {
             print("Working...")
             completion()
@@ -68,7 +68,7 @@ enum Closures {
     }
     
     /// Shorthand syntax with collections
-    static func shorthandWithCollections() {
+    private static func shorthandWithCollections() {
         let numbers = [1, 2, 3, 4]
 
         // Full syntax

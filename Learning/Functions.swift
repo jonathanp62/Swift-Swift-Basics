@@ -32,7 +32,7 @@ enum Functions {
     ///   - person: The name of the person
     ///   - day: The day of the week
     /// - Returns: The greeting
-    static func greet(_ person: String, on day: String) -> String {
+    private static func greet(_ person: String, on day: String) -> String {
         // _ is the no argument label
 
         let lunchSpecial = getLunchSpecial(day: day)
@@ -44,7 +44,7 @@ enum Functions {
     /// Return the lunch for the specified day of the week
     /// - Parameter day: The day of the week
     /// - Returns: The lunch special
-    static func getLunchSpecial(day: String) -> String {
+    private static func getLunchSpecial(day: String) -> String {
         let special = switch day {
             case "Sunday":
                 "Eggs and Bacon"
@@ -70,7 +70,7 @@ enum Functions {
     /// Return a tuple of statistics for the given array of integers
     /// - Parameter scores: An array of integers
     /// - Returns: A tuple with the min, max, and sum of the specified integer array
-    static func calculateStatistics(scores: [Int]) -> (min: Int, max: Int, sum: Int) {
+    private static func calculateStatistics(scores: [Int]) -> (min: Int, max: Int, sum: Int) {
         var min = scores[0]
         
         var max = scores[0]
@@ -90,7 +90,7 @@ enum Functions {
     }
     
     /// Return fifteen and demonstrate a nested function
-    static func getFifteen() -> Int {
+    private static func getFifteen() -> Int {
         var y = 10
         
         /// Add 5 to 'y'
@@ -106,7 +106,7 @@ enum Functions {
     
     /// Return an incrementer function
     /// - Returns: A function that takes an Int and returns that value incremented by one
-    static func makeIncrementer() -> ((Int) -> Int) {
+    private static func makeIncrementer() -> ((Int) -> Int) {
         /// A function that increments an integer value
         /// - Parameter number: The value
         /// - Returns: The function
@@ -122,7 +122,7 @@ enum Functions {
     ///   - list: A list of integers
     ///   - condition: The function that is applied to each number in the list
     /// - Returns: True if at least one number matches the condition
-    static func hasAnyMatches(list: [Int], condition: (Int) -> Bool) -> Bool {
+    private static func hasAnyMatches(list: [Int], condition: (Int) -> Bool) -> Bool {
         for item in list {
             if condition(item) {
                 return true
@@ -135,7 +135,7 @@ enum Functions {
     /// Return true if the number is less than ten
     /// - Parameter number: A number
     /// - Returns: True if the number is less than ten
-    static func lessThanTen(number: Int) -> Bool {
+    private static func lessThanTen(number: Int) -> Bool {
         return number < 10
     }
 }

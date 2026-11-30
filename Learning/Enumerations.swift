@@ -19,7 +19,7 @@ enum Enumerations {
     }
     
     /// The ranks method
-    static func ranks() {
+    private static func ranks() {
         let ace = Rank.ace
         let aceRawValue = ace.rawValue
         
@@ -53,7 +53,7 @@ enum Enumerations {
     }
     
     /// The suits method
-    static func suits() {
+    private static func suits() {
         let hearts = Suit.hearts
         
         print(hearts.simpleDescription())

@@ -19,7 +19,7 @@ enum ControlFlow {
         ranges()
     }
     
-    static func scores() {
+    private static func scores() {
         let individualScores = [75, 43, 103, 87, 12]
         var teamScore = 0
         
@@ -44,7 +44,7 @@ enum ControlFlow {
         print("Score:", teamScore, scoreDecoration)
     }
     
-    static func optionals() {
+    private static func optionals() {
         let optionalString: String? = "Hello"
         
         print(optionalString == nil)    // false
@@ -69,7 +69,7 @@ enum ControlFlow {
         print(greeting)
     }
     
-    static func switches() {
+    private static func switches() {
         let vegetable = "red pepper"
         
         switch vegetable {
@@ -84,7 +84,7 @@ enum ControlFlow {
         }
     }
     
-    static func forIn() {
+    private static func forIn() {
         let interestingNumbers = [
             "Prime": [2, 3, 5, 7, 11, 13],
             "Fibonacci": [1, 1, 2, 3, 5, 8],
@@ -106,7 +106,7 @@ enum ControlFlow {
         print(largest)  // 25
     }
     
-    static func whiles() {
+    private static func whiles() {
         var n = 2
         
         while n < 100 {
@@ -124,7 +124,7 @@ enum ControlFlow {
         print(m)    // 128
     }
     
-    static func ranges() {
+    private static func ranges() {
         var total = 0
         
         for i in 0..<4 {

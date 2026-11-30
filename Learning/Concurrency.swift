@@ -12,7 +12,7 @@ enum Concurrency {
     /// An asynchronous function
     /// - Parameter server: The type of server
     /// - Returns: A numeric user ID
-    static func fetchUserID(from server: String) async -> Int {
+    private static func fetchUserID(from server: String) async -> Int {
         if server == "primary" {
             return 97
         }
@@ -23,7 +23,7 @@ enum Concurrency {
     /// An asynchronous function
     /// - Parameter server: The type of server
     /// - Returns: The name of the user
-    static func fetchUsername(from server: String) async -> String {
+    private static func fetchUsername(from server: String) async -> String {
         let userID = await fetchUserID(from: server)
         
         if userID == 501 {
