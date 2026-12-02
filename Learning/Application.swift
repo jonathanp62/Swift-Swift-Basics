@@ -47,6 +47,8 @@ enum Application {
         }
         
         dispatchGroup.wait()
+        
+        Protocols.run()
     }
     
     /// The hello function
