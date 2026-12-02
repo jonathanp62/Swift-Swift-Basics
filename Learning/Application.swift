@@ -49,6 +49,8 @@ enum Application {
         dispatchGroup.wait()
         
         Protocols.run()
+        
+        intExtension()
     }
     
     /// The hello function
@@ -56,5 +58,15 @@ enum Application {
     /// - Returns: A personalized greeting string
     private static func hello(person: String) -> String {
         return "Hello, \(person)!"
+    }
+    
+    private static func intExtension() {
+        print(8.simpleDescription)
+        
+        var eight = 8
+        
+        eight.adjust()
+        
+        print(eight.simpleDescription)
     }
 }
