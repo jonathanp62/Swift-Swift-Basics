@@ -12,6 +12,7 @@ import Foundation
 enum Application {
     /// The main function
     static func main() {
+        print(hello(person: nil))
         print("Hello, World!")
         print(hello(person: "Jonathan"))
         
@@ -56,9 +57,13 @@ enum Application {
     }
     
     /// The hello function
-    /// - Parameter person: The name of the person
+    /// - Parameter person: The optional name of the person
     /// - Returns: A personalized greeting string
-    private static func hello(person: String) -> String {
+    private static func hello(person: String?) -> String {
+        guard let person else {
+            return "Hello!"
+        }
+        
         return "Hello, \(person)!"
     }
     
