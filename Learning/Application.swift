@@ -51,6 +51,8 @@ enum Application {
         Protocols.run()
         
         intExtension()
+        
+        ErrorHandling.run()
     }
     
     /// The hello function
