@@ -24,7 +24,26 @@ enum Application {
         Closures.run()
         Classes.run()
         Enumerations.run()
+        Protocols.run()
+        ErrorHandling.run()
+
+        concurrency()
+        intExtension()
+    }
+    
+    /// The hello function
+    /// - Parameter person: The optional name of the person
+    /// - Returns: A personalized greeting string
+    private static func hello(person: String?) -> String {
+        guard let person else {
+            return "Hello!"
+        }
         
+        return "Hello, \(person)!"
+    }
+    
+    /// The concurrency function
+    private static func concurrency() {
         let dispatchGroup = DispatchGroup()
         let servers = ["primary", "secondary"]
 
@@ -48,25 +67,9 @@ enum Application {
         }
         
         dispatchGroup.wait()
-        
-        Protocols.run()
-        
-        intExtension()
-        
-        ErrorHandling.run()
     }
     
-    /// The hello function
-    /// - Parameter person: The optional name of the person
-    /// - Returns: A personalized greeting string
-    private static func hello(person: String?) -> String {
-        guard let person else {
-            return "Hello!"
-        }
-        
-        return "Hello, \(person)!"
-    }
-    
+    /// Function that exercises the extension on Int
     private static func intExtension() {
         print(8.simpleDescription)
         
