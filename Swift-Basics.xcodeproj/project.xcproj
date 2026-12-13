@@ -14,9 +14,17 @@
     {
       "kind": "folder",
       "path": "Learning",
-      "target-membership": [ "Learning", "LearningTests" ],
+      "target-membership": [
+        "Learning",
+        "LearningTests",
+      ],
       "membership-exceptions": [
-        { "target": "LearningTests", "exclusions": [ "Application.swift" ] },
+        {
+          "target": "LearningTests",
+          "exclusions": [
+            "Application.swift",
+          ],
+        },
       ],
     },
     { "kind": "folder", "path": "LearningTests", "target-membership": [ "LearningTests" ] },

@@ -26,6 +26,7 @@ enum Application {
         Enumerations.run()
         Protocols.run()
         ErrorHandling.run()
+        Generics.run()
 
         concurrency()
         intExtension()
