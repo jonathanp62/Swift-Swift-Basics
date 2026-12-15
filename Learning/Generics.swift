@@ -14,6 +14,11 @@ enum Generics {
         print(makeArray(repeating: "knock", numberOfTimes: 4))
         print(makeArray(repeating: 64, numberOfTimes: 4))
         print(anyCommonElements([1, 2, 3], [3]))    // True
+        
+        print(commonElements(
+            ["one", "two", "three", "four", "five"],
+            ["two", "three", "four", "five", "six"]
+        ))
     }
     
     /// Make an array of elements
@@ -49,5 +54,25 @@ enum Generics {
             }
             
             return false
+    }
+    
+    /// Return an array of elements that exist in both sequences.
+    /// - Parameters:
+    ///   - lhs: The left hand sequence
+    ///   - rhs: The right hand sequence
+    /// - Returns: The array of elements that exist in both sequences
+    private static func commonElements<T: Sequence, U: Sequence>(_ lhs: T, _ rhs: U) -> [T.Element]
+        where T.Element: Equatable, T.Element == U.Element {
+            var commons: [T.Element] = []
+            
+            for lhsItem in lhs {
+                for rhsItem in rhs {
+                    if lhsItem == rhsItem {
+                        commons.append(lhsItem)
+                    }
+                }
+            }
+
+            return commons
     }
 }
